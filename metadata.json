@@ -1,0 +1,5 @@
+{
+  "name": "Quantum Double Slit Simulator",
+  "description": "An interactive simulation of the famous Double Slit Experiment demonstrating wave-particle duality, interference patterns, and the observer effect.",
+  "requestFramePermissions": []
+}

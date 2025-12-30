@@ -1,0 +1,36 @@
+{
+  "title": "Duplex foramen",
+  "subtitle": "Explore the fundamental mystery of quantum mechanics. Observe how matter behaves as both a wave and a particle, and how the act of observation collapses the probability distribution.",
+  "header": {
+    "whatIsHappening": "What is happening?"
+  },
+  "controls": {
+    "labControls": "Lab Controls",
+    "simulationMode": "Simulation Mode",
+    "wave": "Wave",
+    "particle": "Particle",
+    "observer": "Observer",
+    "detectorOn": "Detector ON (Collapse)",
+    "detectorOff": "Detector OFF",
+    "detectorDescription": "Turning on the detector collapses the wave function, destroying the interference pattern.",
+    "slitDistance": "Slit Distance (d)",
+    "wavelength": "Wavelength (λ)",
+    "simulationSpeed": "Simulation Speed",
+    "resetScreenData": "Reset Screen Data",
+    "pause": "Pause",
+    "resume": "Resume",
+    "expectedPattern": "Expected Pattern",
+    "particleClumps": "PARTICLE (CLUMPS)",
+    "interferenceWave": "INTERFERENCE (WAVE)"
+  },
+  "infoBox": {
+    "waveMode": "In Wave Mode, wavefronts originate from the source, pass through both slits simultaneously, and interfere with each other. Where peaks meet peaks, intensity is high (constructive interference). This creates the characteristic striped pattern on the screen.",
+    "particleModeUnobserved": "In Particle Mode (Unobserved), individual particles are fired. However, they follow the probability rules of the wave function. Over time, even though they arrive one by one, they build up the same interference pattern as the waves. This suggests each particle interferes with itself!",
+    "particleModeObserved": "With the Observer Active, we measure which slit the particle passes through. This 'measurement' collapses the wave function. The particle behaves like a classical bullet, passing through only one slit. No interference pattern forms, just two piles of hits."
+  },
+  "languageSwitcher": {
+    "english": "English",
+    "portuguese": "Portuguese",
+    "russian": "Russian"
+  }
+}

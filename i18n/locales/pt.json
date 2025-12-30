@@ -1,0 +1,36 @@
+{
+  "title": "Duplex foramen",
+  "subtitle": "Explore o mistério fundamental da mecânica quântica. Observe como a matéria se comporta como onda e partícula, e como o ato de observar colapsa a distribuição de probabilidade.",
+  "header": {
+    "whatIsHappening": "O que está acontecendo?"
+  },
+  "controls": {
+    "labControls": "Controles do Laboratório",
+    "simulationMode": "Modo de Simulação",
+    "wave": "Onda",
+    "particle": "Partícula",
+    "observer": "Observador",
+    "detectorOn": "Detector LIGADO (Colapso)",
+    "detectorOff": "Detector DESLIGADO",
+    "detectorDescription": "Ligar o detector colapsa a função de onda, destruindo o padrão de interferência.",
+    "slitDistance": "Distância entre Fendas (d)",
+    "wavelength": "Comprimento de Onda (λ)",
+    "simulationSpeed": "Velocidade da Simulação",
+    "resetScreenData": "Resetar Dados",
+    "pause": "Pausar",
+    "resume": "Continuar",
+    "expectedPattern": "Padrão Esperado",
+    "particleClumps": "PARTÍCULA (ACUMULADOS)",
+    "interferenceWave": "INTERFERÊNCIA (ONDA)"
+  },
+  "infoBox": {
+    "waveMode": "No Modo Onda, frentes de onda se originam da fonte, passam por ambas as fendas simultaneamente e interferem entre si. Onde picos se encontram, a intensidade é alta (interferência construtiva). Isso cria o padrão listrado característico na tela.",
+    "particleModeUnobserved": "No Modo Partícula (Não observado), partículas individuais são disparadas. No entanto, elas seguem as regras de probabilidade da função de onda. Com o tempo, mesmo que cheguem uma a uma, elas formam o mesmo padrão de interferência das ondas. Isso sugere que cada partícula interfere consigo mesma!",
+    "particleModeObserved": "Com o Observador Ativo, medimos por qual fenda a partícula passa. Esta 'medição' colapsa a função de onda. A partícula se comporta como uma bala clássica, passando por apenas uma fenda. Nenhum padrão de interferência se forma, apenas dois montes de impactos."
+  },
+  "languageSwitcher": {
+    "english": "Inglês",
+    "portuguese": "Português",
+    "russian": "Russo"
+  }
+}
